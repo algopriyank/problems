@@ -15,6 +15,7 @@ Here, I'll be sharing a repository where I'll compile all the coding problem sol
 |  |
 | ------- |
 | [1929-concatenation-of-array](https://github.com/algopriyank/problems/tree/master/1929-concatenation-of-array) |
+| [3894-traffic-signal-color](https://github.com/algopriyank/problems/tree/master/3894-traffic-signal-color) |
 ## Linked List
 |  |
 | ------- |
@@ -23,6 +24,7 @@ Here, I'll be sharing a repository where I'll compile all the coding problem sol
 |  |
 | ------- |
 | [0002-add-two-numbers](https://github.com/algopriyank/problems/tree/master/0002-add-two-numbers) |
+| [3894-traffic-signal-color](https://github.com/algopriyank/problems/tree/master/3894-traffic-signal-color) |
 ## Recursion
 |  |
 | ------- |
@@ -47,4 +49,8 @@ Here, I'll be sharing a repository where I'll compile all the coding problem sol
 |  |
 | ------- |
 | [0075-sort-colors](https://github.com/algopriyank/problems/tree/master/0075-sort-colors) |
+## String
+|  |
+| ------- |
+| [3894-traffic-signal-color](https://github.com/algopriyank/problems/tree/master/3894-traffic-signal-color) |
 <!---LeetCode Topics End-->
